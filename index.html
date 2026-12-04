@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Drone show</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="show"></canvas>
+  <div id="welcome" class="welcome" hidden>
+    <h1>Drone Show Portrait</h1>
+    <p>Turn a photo into a drone light show.<br>Your photo stays on this computer.</p>
+    <input id="nameInput" type="text" maxlength="24" placeholder="Optional name" aria-label="Name">
+    <button id="choosePhoto" type="button">Choose a photo</button>
+    <small>or drop one anywhere on this page</small>
+  </div>
+  <div id="controls" class="controls" aria-label="Drone show controls">
+    <button data-action="photo" aria-label="Choose photo" title="Choose photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+    </button>
+    <button data-action="name" aria-label="Set name" title="Set name">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4v3h5v12h3V7h5V4h-13zm19 5h-9v3h3v7h3v-7h3V9z"/></svg>
+    </button>
+    <button data-action="replay" aria-label="Replay" title="Replay">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg>
+    </button>
+    <button data-action="save" aria-label="Save portrait" title="Save portrait">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+    </button>
+    <button id="soundButton" data-action="sound" aria-label="Turn sound on" title="Turn sound on">
+      <svg id="soundIcon" viewBox="0 0 24 24" aria-hidden="true"></svg>
+    </button>
+  </div>
+  <input id="fileInput" type="file" accept="image/*" hidden>
+  <script src="photo.js"></script>
+  <script src="drone-show.js"></script>
+</body>
+</html>
